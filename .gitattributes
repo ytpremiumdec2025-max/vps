@@ -1,0 +1,2 @@
+xui/x-ui/bin/geosite_RU.dat filter=lfs diff=lfs merge=lfs -text
+xui/x-ui/x-ui filter=lfs diff=lfs merge=lfs -text
